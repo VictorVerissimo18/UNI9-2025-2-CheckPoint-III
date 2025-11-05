@@ -1,7 +1,13 @@
-public class Instagram{
+Instagram.cs
 
-    public void EnviarMensagem(string numero, TextMessage){
+using System;
 
-        Console.WriteLine($"Enviando mensagem de texto para o número {numero}")
+public class Instagram
+{
+    public void EnviarMensagem(string usuario, Mensagem mensagem)
+    {
+        Console.WriteLine($"[INSTAGRAM] Enviando mensagem para o usuário: @{usuario}");
+        mensagem.ExibirDetalhes();
+        Console.WriteLine("-------------------------------------");
     }
 }

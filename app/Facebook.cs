@@ -1,7 +1,11 @@
-public class Facebook{
+sing System;
 
-    public void EnviarMensagem(string numero, TextMessage){
-
-        Console.WriteLine($"Enviando mensagem de texto para o número {numero}")
+public class Facebook
+{
+    public void EnviarMensagem(string usuario, Mensagem mensagem)
+    {
+        Console.WriteLine($"[FACEBOOK] Enviando mensagem para o usuário: @{usuario}");
+        mensagem.ExibirDetalhes();
+        Console.WriteLine("-------------------------------------");
     }
 }

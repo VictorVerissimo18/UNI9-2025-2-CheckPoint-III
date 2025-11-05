@@ -1,11 +1,15 @@
-public abstract class MessageBase
+using System;
+
+public abstract class Mensagem
 {
-    protected MessageBase(string message)
+    public string Conteudo { get; }
+    public DateTime DataEnvio { get; }
+
+    public Mensagem(string conteudo)
     {
-        Message = message;
-        SendAt = DateTime.Now;
+        Conteudo = conteudo;
+        DataEnvio = DateTime.Now;
     }
 
-    public string Message { get; }
-    public DateTime SendAt { get; }
+    public abstract void ExibirDetalhes();
 }

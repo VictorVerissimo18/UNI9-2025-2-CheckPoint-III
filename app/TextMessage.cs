@@ -1,5 +1,3 @@
-TextMessage.cs
-
 using System;
 
 public class TextMessage : Mensagem
